@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iris privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0 auto; max-width:44rem; padding:2.5rem 1.25rem 4rem;
+         font:16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         color:#14181b; background:#fff; }
+  @media (prefers-color-scheme: dark) { body { color:#eef2f4; background:#0f1316; } a { color:#2FDD96; } }
+  h1 { font-size:1.6rem; line-height:1.25; margin:0 0 .35rem; letter-spacing:-.01em; }
+  h2 { font-size:1.05rem; margin:2rem 0 .4rem; letter-spacing:-.005em; }
+  .sub { margin:0 0 2rem; opacity:.7; font-size:.95rem; }
+  ul { padding-left:1.15rem; } li { margin:.3rem 0; }
+  a { color:#0f7a52; }
+  .rule { height:1px; background:currentColor; opacity:.12; margin:2rem 0; border:0; }
+  footer { font-size:.9rem; opacity:.7; }
+</style>
+</head>
+<body>
+<h1>Iris privacy policy</h1>
+<p class="sub">Iris is an on-device content filter for Android. Effective 30 December 2026.</p>
+
+<p>Iris filters what a phone can reach. It does that work on the phone itself. This page says exactly what stays on the device, what the optional management connection sends, and what we never do.</p>
+
+<h2>What stays on the phone</h2>
+<ul>
+  <li><strong>Filtering decisions.</strong> Iris checks page and app addresses against filter lists on the device. The addresses a phone visits are not sent to us, and no browsing history is uploaded.</li>
+  <li><strong>Your settings.</strong> Filter levels, category choices, your own allow and block lists, screen-time limits, the admin password and its unlock state are stored on the phone.</li>
+  <li><strong>The block log.</strong> The record of what was blocked is kept on the phone so the admin can read it there.</li>
+  <li><strong>Device-owner rules.</strong> Where a phone is set up with Iris as device owner, the rules that lock settings, block app installs or keep the phone in a single app are enforced by Android on the phone.</li>
+</ul>
+
+<h2>What the optional management connection sends</h2>
+<p>Iris can be paired with a management app so one admin can set the rules for a phone, and so a phone can ask the admin for a temporary unlock. This is optional. If it is not set up, nothing leaves the phone.</p>
+<p>When it is set up, the connection carries only these things:</p>
+<ul>
+  <li>the policy the admin has set for that phone, so the phone can apply it;</li>
+  <li>an unlock request and the admin's answer, with the time window that was granted;</li>
+  <li>a random push token, so the phone can be told that a new policy or an answer is waiting;</li>
+  <li>a device label the admin chose, so the admin can tell one phone from another.</li>
+</ul>
+<p>These records are held only as long as needed to deliver them. They are not used for advertising, profiling or analytics, and they are not sold. No account is needed to run the filter on a phone.</p>
+
+<h2>What we never do</h2>
+<ul>
+  <li>No advertising, and no advertising identifier.</li>
+  <li>No analytics or crash reporting that identifies a person.</li>
+  <li>No selling or renting of data to anyone.</li>
+  <li>No reading of messages, photos, contacts, call logs or files for any purpose other than the filtering rules the admin has set, and then only on the device.</li>
+</ul>
+
+<h2>Permissions, and why each one is asked for</h2>
+<ul>
+  <li><strong>VPN service.</strong> Android routes a phone's traffic through Iris so it can filter addresses. Traffic is not stored or inspected beyond the address check.</li>
+  <li><strong>Accessibility (where the admin enables it).</strong> Used to read the address of the screen in view so the filter can act on it.</li>
+  <li><strong>Usage access and app list.</strong> Used for app limits and to block chosen apps.</li>
+  <li><strong>Device admin or device owner (where the admin enables it).</strong> Used to keep Iris from being removed without the admin password, and for the lock-down features.</li>
+  <li><strong>Notifications.</strong> Used to show that the filter is running and to show a blocked page or a time limit.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Iris is meant to be set up by an adult on a phone they are responsible for, including a child's phone. It does not create a child account and does not collect a child's personal information. An admin's own contact email, if entered, stays on the device and in the management connection described above.</p>
+
+<h2>Deleting data</h2>
+<p>Removing Iris from a phone deletes its settings and its block log from that phone. Where a phone was paired with a management app, the admin can delete the device from the management app, which removes its policy and its push token from the connection.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears on this page with a new effective date.</p>
+
+<hr class="rule">
+<footer>
+  <p>Iris is published by Avi Shor. Questions about this policy: <a href="mailto:avishorwork@gmail.com">avishorwork@gmail.com</a>.</p>
+</footer>
+</body>
+</html>
