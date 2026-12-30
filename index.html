@@ -59,6 +59,21 @@ last settings it had and sends nothing.</p>
   <li>The phone status, requests and blocked counts the relay reports, so the admin can see them.</li>
 </ul>
 
+<h2>The owner app</h2>
+<p>A third app, <strong>Iris Owner</strong> (<code>app.iris.owner</code>), belongs to a single owner account,
+held by the person who runs this service. It is not a filter: it filters nothing on any phone and does not
+sit between the phone and the internet.</p>
+<ul>
+  <li>The owner can see the people, admins and phones using Iris, the requests made from a phone, and
+      whether a phone's filter is on.</li>
+  <li>The owner can take the filter off a phone. The owner cannot turn a filter back on: the relay refuses
+      that, not only the app.</li>
+  <li>The owner can keep a private note about a person. Neither the person nor their admin sees it.</li>
+  <li>The owner app collects nothing from the phone. It only sends the actions the owner takes.</li>
+</ul>
+<p>The owner signs in with a one-time setup link. The device that used it keeps that sign-in until the
+owner revokes it.</p>
+
 <h2>Managing the phone</h2>
 <p>A phone that has been paired with Iris Admin is managed by that admin. The admin can change filter
 settings and can remove the filter from the phone. Removing the filter is the admin's decision alone: there
