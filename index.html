@@ -41,7 +41,17 @@
   <li>an unlock request and the admin's answer, with the time window that was granted;</li>
   <li>a random push token, so the phone can be told that a new policy or an answer is waiting;</li>
   <li>a device label the admin chose, so the admin can tell one phone from another.</li>
+  <li>a usage summary, only if the admin turns usage reporting on: screen time, per-app duration and limit events, as described below.</li>
 </ul>
+<h2>Usage reporting, when a phone is managed</h2>
+<p>When a phone is paired with the management app, the admin can turn usage reporting on. It sends a summary to that admin, and only to that admin:</p>
+<ul>
+  <li><strong>Screen time.</strong> How long the phone was in use today.</li>
+  <li><strong>Per-app duration.</strong> How long each app was used today, by app name, with the most-used apps first.</li>
+  <li><strong>Limit events.</strong> When a screen-time limit or an app limit was reached, which one, and at what time.</li>
+</ul>
+<p>The summary is built from Android's own usage records on the phone. It contains no message content, nothing that was typed, no screenshots or screen captures, no browsing history or page addresses, no notification text, no contacts, no files, no photos and no location. It is kept for 30 days and then deleted. Deleting the phone from the management app deletes it sooner.</p>
+
 <p>These records are held only as long as needed to deliver them. They are not used for advertising, profiling or analytics, and they are not sold. No account is needed to run the filter on a phone.</p>
 
 <h2>What we never do</h2>
@@ -58,6 +68,7 @@
   <li><strong>Device admin or device owner (where the admin enables it).</strong> Used to keep Iris from being removed without the admin password, and for the lock-down features.</li>
   <li><strong>Contacts</strong> (only when the admin turns on call screening): used on the device to tell saved contacts from unknown callers.</li>
   <li><strong>Phone state and call screening</strong> (only when the admin turns it on): used to apply the admin call rules.</li>
+  <li><strong>Usage access</strong> (only when the admin turns on usage reporting): used on the device to build the screen time and per-app summary the admin asked for.</li>
   <li><strong>Notifications.</strong> Used to show that the filter is running and to show a blocked page or a time limit.</li>
 </ul>
 
