@@ -23,13 +23,13 @@
 <p class="lede">This covers two Android apps: <strong>Iris</strong> (<code>app.iris.filter</code>), the filter that
 runs on a phone, and <strong>Iris Admin</strong> (<code>app.iris.admin</code>), the app the person who manages
 that phone uses.</p>
-<p class="small">Last updated: 30 December 2026</p>
+<p class="small">Last updated: 31 December 2026</p>
 
 <h2>What Iris on the phone collects</h2>
 <ul>
   <li>A random identifier for the phone, so the admin's app can tell one phone from another.</li>
   <li>The link to the admin: the pairing that says which admin manages this phone.</li>
-  <li>Counts, not contents: how many lookups were blocked, and which categories they were in.</li>
+  <li>Counts, not contents: how many lookups were blocked, and which categories they were in. Those counts, and any message or request you send from the phone, are what reach the admin's relay. Nothing else about what the phone does leaves it.</li>
   <li>The app version, and whether the filter is running.</li>
   <li>The domain names the phone asks the system resolver for, checked on the phone to decide whether to
       block them. Only the decision and the count are kept; the list of sites a person visited is not
